@@ -125,7 +125,11 @@
     margin: 6px 0;
 }
 
-/* /papers/ section spacing */
+/* /papers/ list layout */
+.main:has(> .papers-section) {
+    --main-width: 960px;
+}
+
 .papers-section {
     margin-top: calc(var(--gap) * 1.25);
 }
