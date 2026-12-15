@@ -18,7 +18,7 @@ cover:
 
 ## Download
 
-- [Paper](Jobloss_paper_20260228.pdf)
+- [Paper](Jobloss_paper_20261213.pdf)
 
 ---
 
