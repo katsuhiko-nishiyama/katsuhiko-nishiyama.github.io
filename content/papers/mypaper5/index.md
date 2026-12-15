@@ -5,6 +5,9 @@ author: ["Katsuhiko Nishiyama"]
 paperStatus: wip
 hideSummary: true
 disableLink: true
+links:
+  - text: "Long Abstract"
+    url: "/papers/mypaper5/working-through-illness.pdf"
 build:
     render: never
 ---
