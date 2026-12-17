@@ -5,7 +5,8 @@ tags: []
 author: ["Katsuhiko Nishiyama"]
 description: ""
 summary: ""
-paperStatus: "R&R"
+paperStatus: published
+publication: "Accepted at *Health Economics*"
 hideSummary: true
 disableLink: true
 cover:
